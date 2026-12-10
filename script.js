@@ -181,13 +181,15 @@
     ],
     certs: [
       "Preparing for:",
-      "  - CompTIA Security+ (SY0-701)",
-      "  - Splunk Core Certified User",
-      "  - Google Cybersecurity Professional Certificate",
+      "  - CompTIA Security+ (SY0-701) \u2014 In progress, Expected March 2027",
+      "  - Splunk Core Certified User \u2014 In progress, Expected March 2027",
+      "  - Google Cybersecurity Professional Certificate \u2014 In progress, Expected March 2027",
+      "  - Cisco Network Defense (NetAcad) \u2014 In progress, Expected March 2027",
       "",
       "Training:",
       "  - Per Scholas \u2014 Cybersecurity with AI Tools, Cohort 2026-RTT-74 (in progress)",
-      "  - Cisco Networking Academy \u2014 Computer Hardware Basics and Operating Systems Basics (course badges, 2026)",
+      "  - Cisco Networking Academy \u2014 Networking Basics, Computer Hardware Basics, and Operating Systems Basics (course badges, 2026)",
+      "    Networking Basics badge: https://www.credly.com/earner/earned/badge/6e154b46-ee56-402c-b966-b99555575860",
       "  - Long Island University \u2014 coursework toward B.S. Computer Science (3 years completed)"
     ],
     contact: [
